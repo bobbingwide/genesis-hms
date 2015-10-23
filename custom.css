@@ -4,7 +4,7 @@
 /* .art-header span.company */
 div.title-area .site-title
 {
-font-size: 64px;
+font-size: 40px;
 font-family: 'Palatino Linotype', Georgia, 'Times New Roman', Times, Serif;
 font-weight: bold;
 font-style: normal;
@@ -28,18 +28,18 @@ text-shadow: 0.7px 0.7px 3px rgba(160, 74, 139, 0.8), 1.4px 1.4px 3px rgba(160, 
 	color: #fdfcfc;
 }
 
-.art-header { color: #ffffff; }
+.site-header { color: #ffffff; }
 
 .art-header span.main-slogan { font-size: 150%; display: block; padding-left: 1%;  white-space: nowrap; }
 
-.art-header div.tel {
+.header-widget-area div.tel {
   font-size: 150%;
   text-shadow: 1px 1px grey;
   text-align: right;
-  padding-top: 10%;
+  padding-top: 0%;
   padding-right: 5%;
 }
-.art-header div.tel:not(:first-child) { padding-top: 0px; }
+.header-widget-area div.tel:not(:first-child) { padding-top: 0px; }
 
 .w60p5 { float: left; display: block; width: 55%; padding-right: 5% }
 .w33p3 { float: left; display: block; width: 30%; padding-right: 3% } 
@@ -66,3 +66,9 @@ input::-webkit-inner-spin-button {
 }
 
 .sd-content ul>li:before { content: none; }
+
+span.genericon { color: white; background: #a61fa6; }
+span.genericon:hover { color: white; background: #b17ca6; }
+
+
+.woocommerce ul.products li.product a img { max-width: 100%; width: auto; }
