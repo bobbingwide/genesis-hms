@@ -1,0 +1,68 @@
+/* (C) Copyright Bobbing Wide 2013-2015 */
+/* Dummy custom.css for any "oik" theme */
+
+/* .art-header span.company */
+div.title-area .site-title
+{
+font-size: 64px;
+font-family: 'Palatino Linotype', Georgia, 'Times New Roman', Times, Serif;
+font-weight: bold;
+font-style: normal;
+text-decoration: none;
+text-shadow: 0.7px 0.7px 3px rgba(160, 74, 139, 0.8), 1.4px 1.4px 3px rgba(160, 74, 139, 0.8), 2.1px 2.1px 4px rgba(160, 74, 139, 0.8), 2.8px 2.8px 3px rgba(160, 74, 139, 0.8), 3.5px 3.5px 3px rgba(160, 74, 139, 0.8);
+  padding: 0 0 0 1%;
+  margin: 0;
+  color: #FDFCFC !important;
+  white-space: nowrap;
+  line-height: 100%;
+}
+
+.site-title a {
+	color: #fdfcfc;
+	text-decoration: none;
+}
+
+
+.site-title a:hover, 
+.site-title a:focus {
+	color: #fdfcfc;
+}
+
+.art-header { color: #ffffff; }
+
+.art-header span.main-slogan { font-size: 150%; display: block; padding-left: 1%;  white-space: nowrap; }
+
+.art-header div.tel {
+  font-size: 150%;
+  text-shadow: 1px 1px grey;
+  text-align: right;
+  padding-top: 10%;
+  padding-right: 5%;
+}
+.art-header div.tel:not(:first-child) { padding-top: 0px; }
+
+.w60p5 { float: left; display: block; width: 55%; padding-right: 5% }
+.w33p3 { float: left; display: block; width: 30%; padding-right: 3% } 
+
+
+.woocommerce .related ul li.product, 
+.woocommerce .related ul.products li.product, 
+.woocommerce .upsells.products ul li.product, 
+.woocommerce .upsells.products ul.products li.product, 
+.woocommerce-page .related ul li.product, 
+.woocommerce-page .related ul.products li.product, 
+.woocommerce-page .upsells.products ul li.product, 
+.woocommerce-page .upsells.products ul.products li.product { width: 25%; }
+
+
+h3 { color: #9D4888; }
+mark { background-color: #ffffff; color: #9D5F90; }
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+.sd-content ul>li:before { content: none; }
