@@ -33,11 +33,11 @@ text-shadow: 0.7px 0.7px 3px rgba(160, 74, 139, 0.8), 1.4px 1.4px 3px rgba(160, 
 .art-header span.main-slogan { font-size: 150%; display: block; padding-left: 1%;  white-space: nowrap; }
 
 .header-widget-area div.tel {
-  font-size: 150%;
+  font-size: 130%;
   text-shadow: 1px 1px grey;
   text-align: right;
   padding-top: 0%;
-  padding-right: 5%;
+  padding-right: 0%;
 }
 .header-widget-area div.tel:not(:first-child) { padding-top: 0px; }
 
@@ -68,7 +68,14 @@ input::-webkit-inner-spin-button {
 .sd-content ul>li:before { content: none; }
 
 span.genericon { color: white; background: #a61fa6; }
-span.genericon:hover { color: white; background: #b17ca6; }
+span.genericon:hover { color: white; background: #954480; }
+
+a span.bw_follow_me { 
+	border-radius: 50%;
+	font-size: 100%;
+	padding: 8px;
+	vertical-align: middle; 
+}
 
 
 .woocommerce ul.products li.product a img { max-width: 100%; width: auto; }
