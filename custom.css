@@ -73,9 +73,36 @@ span.genericon:hover { color: white; background: #954480; }
 a span.bw_follow_me { 
 	border-radius: 50%;
 	font-size: 100%;
-	padding: 8px;
+	padding: 8px 12px;
 	vertical-align: middle; 
+	/* background: url( "http://qw/handmadestudios/wp-content/uploads/2015/06/YN1126-Navia-Uno-cerise-copy.jpg" ) no-repeat center center; */
+	background: url( "//qw/handmadestudios/wp-content/uploads/2015/04/287.jpg" ) no-repeat center center;
 }
 
 
 .woocommerce ul.products li.product a img { max-width: 100%; width: auto; }
+
+header span.email a { 
+	color: #ffffff; 
+}
+header span.email a:focus,
+header span.email a:hover {
+	color: 	#a61fa6;
+}
+
+a.bw_post { 
+	background-color: grey;
+	color: white;
+	display: block;
+	padding: 5px 0px 5px 10px;
+	text-transform: uppercase;
+	width: 100%;
+}
+
+div.mc_custom_border_hdr { 
+	display: none; 
+}
+
+.mc_header { 
+	margin-bottom: 0px; 
+}
