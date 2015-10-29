@@ -409,7 +409,7 @@ textarea {
 	font-size: 18px;
 	font-size: 1.8rem;
 	font-weight: 300;
-	padding: 16px;
+	/* padding: 16px; */
 	width: 100%;
 }
 
@@ -472,7 +472,7 @@ input:focus[type="button"],
 input:focus[type="reset"],
 input:focus[type="submit"],
 .button:focus  {
-	background-color: #c3251d;
+	background-color: #b17c86;
 	color: #fff;
 }
 
@@ -545,7 +545,6 @@ th {
 
 .screen-reader-text:focus,
 .screen-reader-shortcut:focus,
-.genesis-nav-menu .search input[type="submit"]:focus,
 .widget_search input[type="submit"]:focus  {
 	clip: auto !important;
 	height: auto;
@@ -560,6 +559,11 @@ th {
 	text-decoration: none;
 	box-shadow: 0 0 2px 2px rgba(0,0,0,.6);
 }
+
+
+.genesis-nav-menu .search input[type="submit"]:focus {
+}
+
 
 .more-link {
     position: relative;
@@ -775,13 +779,13 @@ th {
 
 .genesis-nav-menu .search input[type="submit"],
 .widget_search input[type="submit"] {
-	border: 0;
-	clip: rect(0, 0, 0, 0);
-	height: 1px;
-	margin: -1px;
-	padding: 0;
-	position: absolute;
-	width: 1px;
+	float: right;
+	padding: 3px 5px;
+	margin: 0 3px;
+	border: 1px solid #000;
+}
+.genesis-nav-menu .search input[type="search"] {
+	width: auto;
 }
 
 /* ## Titles
@@ -1188,7 +1192,7 @@ img.alignright,
 }
 
 .genesis-nav-menu > .search {
-	padding: 10px 0 0;
+	padding: 6px 0 0;
 }
 
 .menu-secondary { 
@@ -1224,6 +1228,7 @@ img.alignright,
 
 .nav-primary .genesis-nav-menu a {
 	color: #fff;
+	text-transform: uppercase;
 }
 
 .nav-primary .genesis-nav-menu .sub-menu a {
@@ -1619,7 +1624,7 @@ li.comment {
 	.genesis-nav-menu li,
 	.site-header ul.genesis-nav-menu,
 	.site-header .search-form {
-		float: none;
+		float: right;
 	}
 
 	.genesis-nav-menu,
