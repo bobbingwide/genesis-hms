@@ -79,7 +79,6 @@ a span.bw_follow_me {
 	background: url( "//qw/handmadestudios/wp-content/uploads/2015/04/287.jpg" ) no-repeat center center;
 }
 
-
 .woocommerce ul.products li.product a img { max-width: 100%; width: auto; }
 
 header span.email a { 
@@ -91,7 +90,7 @@ header span.email a:hover {
 }
 
 a.bw_post { 
-	background-color: grey;
+	background-color: #954480;
 	color: white;
 	display: block;
 	padding: 5px 0px 5px 10px;
@@ -99,10 +98,25 @@ a.bw_post {
 	width: 100%;
 }
 
+a.bw_post:hover {
+	background-color: #b17ca6;
+}	
+
 div.mc_custom_border_hdr { 
 	display: none; 
 }
 
 .mc_header { 
 	margin-bottom: 0px; 
+}
+
+div.bw_thumbnail { 
+	max-height: 180px;
+	overflow: hidden;
+	margin-bottom: 14px;
+}
+
+.pages div {
+	max-width: 320px;
+	overflow: hidden;
 }
