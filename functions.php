@@ -26,8 +26,8 @@ function functions_loaded() {
 	//* Add support for custom background
 	add_theme_support( 'custom-background' );
 
-	//* Add support for 4-column footer widgets
-	add_theme_support( 'genesis-footer-widgets', 4 );
+	//* Add support for 5-column footer widgets
+	add_theme_support( 'genesis-footer-widgets', 5 );
 
 	add_filter( 'genesis_footer_creds_text', "hms_footer_creds_text" );
 	
@@ -48,6 +48,7 @@ function functions_loaded() {
 	add_filter( 'wp_nav_menu_items', 'hms_wp_nav_menu_items', 10, 2 );
 	add_filter( "genesis_search_button_text", "hms_search_button_text" );
 	add_filter( "genesis_search_text", "hms_search_text" );
+	add_filter( 'woocommerce_billing_fields', 'hms_billing_fields', 10, 1 );
  
 }
 
@@ -58,9 +59,12 @@ function hms_wp_nav_menu_items( $menu, $args ) {
 	if ( 'primary' === $args->theme_location ) {
 		$cart = hms_cart();
 		$menu .= '<li class="menu-item cart">' . $cart . '</li>';
+	}
+	if ( 'secondary' === $args->theme_location ) {
 		$search = hms_get_search_form();
 		$menu  .= '<li class="menu-item right search">' . $search . '</li>';
 	}
+	
 	return( $menu );
 }
 
@@ -132,12 +136,13 @@ function hms_cart() {
 	$cart = $icon;
 
 	$cart_contents_count = $wc_cart->cart_contents_count;
-	$cart_contents = '<span class="count">' . sprintf( _n( '%d item', '%d items', $cart_contents_count, 'genesis-hms'), $cart_contents_count) . '</span>';
-	$cart .= $cart_contents;
+	if ( $cart_contents_count ) {
+		$cart_contents = '<span class="count">' . sprintf( _n( '%d item', '%d items', $cart_contents_count, 'genesis-hms'), $cart_contents_count) . '</span>';
+		$cart .= $cart_contents;
 	
-	$cart_total = $wc_cart->get_cart_total();
-	$cart .= $cart_total;
-	
+		$cart_total = $wc_cart->get_cart_total();
+		$cart .= $cart_total;
+	}
 	$cart = retlink( null, $cart_url, $cart );
 	return $cart;
 }
@@ -167,6 +172,14 @@ function hms_cart() {
 	// }
 	echo $menu_item;
 */
+
+
+
+ 
+function hms_billing_fields( $address_fields ) {
+	$address_fields['billing_phone']['required'] = false;
+	return $address_fields;
+}
 	
 
 
