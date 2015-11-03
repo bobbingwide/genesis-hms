@@ -566,12 +566,12 @@ th {
 .site-inner,
 .wrap {
 	margin: 0 auto;
-	max-width: 1200px;
+	max-width: 1000px;
 }
 
 .site-inner {
 	clear: both;
-	padding-top: 40px;
+	padding-top: 0px;
 }
 
 /* ## Column Widths and Positions
@@ -582,7 +582,7 @@ th {
 .content-sidebar-sidebar .content-sidebar-wrap,
 .sidebar-content-sidebar .content-sidebar-wrap,
 .sidebar-sidebar-content .content-sidebar-wrap {
-	width: 980px;
+	width: 780px;
 }
 
 .content-sidebar-sidebar .content-sidebar-wrap {
@@ -598,7 +598,7 @@ th {
 
 .content {
 	float: right;
-	width: 800px;
+	width: 600px;
 }
 
 .content-sidebar .content,
@@ -1072,7 +1072,7 @@ img.alignright,
 .site-header .widget-area {
 	float: right;
 	text-align: right;
-	width: 800px;
+	width: 600px;
 }
 
 
@@ -1081,8 +1081,8 @@ img.alignright,
 
 .genesis-nav-menu {
 	clear: both;
-	font-size: 16px;
-	font-size: 1.6rem;
+	font-size: 15px;
+	font-size: 1.5rem;
 	line-height: 1;
 	width: 100%;
 	text-align: center;
@@ -1215,7 +1215,7 @@ img.alignright,
 
 .nav-primary .genesis-nav-menu a {
 	color: #fff;
-	text-transform: uppercase;
+	/* text-transform: uppercase; */
 }
 
 .nav-primary .genesis-nav-menu .sub-menu a {

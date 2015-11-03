@@ -67,8 +67,8 @@ input::-webkit-inner-spin-button {
 
 .sd-content ul>li:before { content: none; }
 
-span.genericon { color: white; background: #a61fa6; }
-span.genericon:hover { color: white; background: #954480; }
+span.genericon { color: #ffffff; background: #a61fa6; }
+span.genericon:hover { color: #954480; background: #ffffff; }
 
 a span.bw_follow_me { 
 	border-radius: 50%;
@@ -153,8 +153,14 @@ div.mc4wp {
 }
 
 div.mc4wp { 
-	padding: 20px; 
+	padding: 10px; 
 }
+
+div.mc4wp p {
+	margin: 0px;
+	font-size: 14px;
+}
+
 
 .woocommerce ul.products li.product .onsale,
 .woocommerce span.onsale {
