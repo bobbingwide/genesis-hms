@@ -162,3 +162,26 @@ div.mc4wp {
 	padding: 0px .202em;
 	margin: 0.5em 0.5em 0px 0px;
 }
+
+.woocommerce-checkout #payment ul.payment_methods li {
+	list-style-type: none;
+}
+
+
+
+
+@media only screen and ( max-width: 480px ) {
+
+div.title-area .site-title {
+	font-size: 32px;
+}
+
+.site-description { display: none; }
+
+.genesis-nav-menu a { 
+	height: 25px;
+	line-height: 25px;
+}
+
+
+} /* end max-width: 480px */
