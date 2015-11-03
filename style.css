@@ -101,7 +101,7 @@ input[type="search"]{
 *,
 *:before,
 *:after {
-	box-sizing: inherit;
+	box-sizing: content-box;
 }
 
 
@@ -397,7 +397,7 @@ textarea {
 	font-size: 1.8rem;
 	font-weight: 300;
 	/* padding: 16px; */
-	width: 100%;
+	max-width: 100%;
 }
 
 input:focus,
@@ -1554,13 +1554,13 @@ li.comment {
 
 	.content,
 	.site-header .widget-area {
-		width: 620px;
+		width: 600px;
 	}
 
 	.sidebar-content-sidebar .content,
 	.sidebar-sidebar-content .content,
 	.content-sidebar-sidebar .content {
-		width: 400px;
+		width: 380px;
 	}
 
 	.footer-widgets-1,
@@ -1569,7 +1569,7 @@ li.comment {
 	.footer-widgets-4,
 	.sidebar-primary,
 	.title-area {
-		width: 300px;
+		width: 360px;
 	}
 
 	.footer-widgets-1 {
