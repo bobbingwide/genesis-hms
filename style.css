@@ -1237,7 +1237,7 @@ img.alignright,
 
 .nav-secondary {
 	background-color: #fff;
-	float: right;
+	float: none;
 	margin-top: 2px;
 	margin-bottom: 2px;
 }
